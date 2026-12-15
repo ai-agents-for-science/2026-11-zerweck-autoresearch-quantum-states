@@ -55,8 +55,8 @@ Tristan Zerweck, ETH Zurich. No paper yet.
 
 ## Licence
 
-The pages and the picture: [CC BY 4.0](LICENSE). Share and adapt them, with credit to
-Tristan Zerweck.
+[Apache 2.0](LICENSE): use, change and share the pages and the picture, also commercially,
+if you keep the licence notice. Copyright 2026 Tristan Zerweck.
 
 ## Use this as a template
 
