@@ -28,7 +28,7 @@ circuits, and a daily agent that reads new arXiv papers.
   browser and click through. It loads nothing from the internet.
 - `preview.jpg`: the picture in the gallery on aiagentsforscience.com.
 
-Machine names and the compute budget are removed from this copy. The pages do not update; the
+Machine names, compute budget and costs are removed from this copy. The pages do not update; the
 agents kept running after the talk.
 
 ## How to run it
@@ -52,6 +52,11 @@ From the page's FAQ:
 ## Contact and citation
 
 Tristan Zerweck, ETH Zurich. No paper yet.
+
+## Licence
+
+The pages and the picture: [CC BY 4.0](LICENSE). Share and adapt them, with credit to
+Tristan Zerweck.
 
 ## Use this as a template
 
